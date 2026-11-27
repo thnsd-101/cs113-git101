@@ -1,8 +1,7 @@
 #include <stdio.h>
 
 int main(){
-
-    printf("Hello Git!\n");
-
+    char text[] = "Hello Git101\n";
+    printf("%s\n", text);
     return 0;
 }
